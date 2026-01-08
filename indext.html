@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uriyah Logistics | Elite African Supply Chain</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="container nav-wrapper">
+            <div class="brand-container">
+                <img src="assets/images/logo.png" alt="URIYAH" class="nav-logo">
+                <div class="brand-meta">
+                    <span class="brand-name">URIYAH</span>
+                    <span class="brand-tagline">Logistics</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#leadership">Leadership</a></li>
+                <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="container">
+                <span class="badge">EST. 2013 | SADC REGION</span>
+                <h1>Seamless Cross-Border <br><span class="text-blue">Logistics Solutions.</span></h1>
+                <p>Specialized transport for minerals, machinery, and essential goods between South Africa and the DRC.</p>
+                <a href="#contact" class="btn-primary">Shipment</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="section container">
+        <h2 class="section-title">Our Service Offering</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1558981396-5fcf84bdf14d?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="card-label">Minerals & Mining</div>
+            </div>
+            <div class="service-card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="card-label">Household Products</div>
+            </div>
+         <div class="service-card">
+    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1501522306109-b3a16e72824e?q=80&w=1470&auto=format&fit=crop')"></div>
+    <div class="card-label">Vehicle & Machinery</div>
+</div>
+            <div class="service-card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="card-label">Construction Equipment</div>
+            </div>
+        </div>
+
+        <div class="workflow-container">
+            <h3 class="text-center mb-sm">Operational WorkFlow</h3>
+            <div class="chevron-path">
+                <div class="chevron-step">
+                    <div class="chevron-content">
+                        <span class="step-num">01</span>
+                        <i class="fas fa-comments-dollar"></i>
+                        <p>Consultation</p>
+                    </div>
+                </div>
+                <div class="chevron-step">
+                    <div class="chevron-content">
+                        <span class="step-num">02</span>
+                        <i class="fas fa-file-invoice-dollar"></i>
+                        <p>Negotiation</p>
+                    </div>
+                </div>
+                <div class="chevron-step">
+                    <div class="chevron-content">
+                        <span class="step-num">03</span>
+                        <i class="fas fa-container-storage"></i>
+                        <p>Acquisition</p>
+                    </div>
+                </div>
+                <div class="chevron-step">
+                    <div class="chevron-content">
+                        <span class="step-num">04</span>
+                        <i class="fas fa-truck-fast"></i>
+                        <p>Confirmation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container text-center">
+            <h3 class="mb-xs">Corporate Strategic Partners</h3>
+            <p class="small-text mb-sm">Select a partner to view their Corporate Wikipedia profile</p>
+            <div class="partner-grid">
+                <div class="partner-item" onclick="openPartner('EL Metals')"><i class="fas fa-industry"></i><span>EL Metals</span></div>
+                <div class="partner-item" onclick="openPartner('CDM Mining')"><i class="fas fa-mountain-city"></i><span>CDM Mining</span></div>
+                <div class="partner-item" onclick="openPartner('Sicomine')"><i class="fas fa-bridge"></i><span>Sicomine</span></div>
+                <div class="partner-item" onclick="openPartner('Astone')"><i class="fas fa-helmet-safety"></i><span>Astone</span></div>
+            </div>
+        </div>
+    </section>
+
+    <div id="partnerModal" class="modal">
+        <div class="modal-content wiki-style">
+            <span class="close" onclick="closePartner()">&times;</span>
+            <div class="wiki-header">
+                <h2 id="wikiTitle"></h2>
+                <span class="wiki-tag">Corporate Partner Profile</span>
+            </div>
+            <div class="wiki-body">
+                <table class="wiki-table">
+                    <tr><th>Industry</th><td id="wikiIndustry"></td></tr>
+                    <tr><th>Key Operations</th><td id="wikiOps"></td></tr>
+                    <tr><th>Region</th><td id="wikiRegion"></td></tr>
+                    <tr><th>Headquarters</th><td id="wikiHQ"></td></tr>
+                </table>
+                <div class="wiki-description">
+                    <h4>Overview</h4>
+                    <p id="wikiDesc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="leadership" class="section container">
+        <h2 class="section-title">Leadership Team</h2>
+        <div class="leader-grid">
+            <div class="leader-card" onclick="openLeaderWiki('Eric Kitenge')">
+                <div class="leader-icon"><i class="fas fa-user-tie"></i></div>
+                <h3>Eric Kitenge</h3>
+                <p class="role">Founder & CEO</p>
+            </div>
+            <div class="leader-card" onclick="openLeaderWiki('Gracia Nehema')">
+                <div class="leader-icon"><i class="fas fa-user-gear"></i></div>
+                <h3>Gracia Nehema</h3>
+                <p class="role">Logistics Manager</p>
+            </div>
+            <div class="leader-card" onclick="openLeaderWiki('Pascal Kalala')">
+                <div class="leader-icon"><i class="fas fa-user-gear"></i></div>
+                <h3>Pascal Kalala</h3>
+                <p class="role">Logistics Manager</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="leaderModal" class="modal">
+        <div class="modal-content wiki-style">
+            <span class="close" onclick="closeLeaderWiki()">&times;</span>
+            <div class="wiki-header">
+                <h2 id="l-Title"></h2>
+                <span class="wiki-tag">Executive Biography</span>
+            </div>
+            <div class="wiki-body">
+                <table class="wiki-table">
+                    <tr><th>Designation</th><td id="l-Role"></td></tr>
+                    <tr><th>Expertise</th><td id="l-Expertise"></td></tr>
+                    <tr><th>Tenure</th><td id="l-Tenure"></td></tr>
+                </table>
+                <div class="wiki-description">
+                    <h4>Professional Background</h4>
+                    <p id="l-Bio"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="contact" class="section bg-navy">
+        <div class="container contact-wrapper">
+            <div class="contact-info">
+                <h2>Contact Command Centers</h2>
+                <div class="region-box">
+                    <h4>South Africa</h4>
+                    <p>Unit 19, 11, Olympia street, Eastgate, Sandton, Johannesburg</p>
+                    <p><i class="fas fa-phone"></i> +27 73 1993 794</p>
+                </div>
+                <div class="region-box">
+                    <h4>DR Congo</h4>
+                    <p>2482, Avenue Desaviateur, Gambela, Lubumbashi</p>
+                    <p><i class="fas fa-phone"></i> +243 83 9932 631</p>
+                </div>
+            </div>
+            <form id="contactForm" class="pro-form">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Corporate Email" required>
+                <select id="intent" required>
+                    <option value="" disabled selected>Select Intent</option>
+                    <option value="Booking">Cargo Booking</option>
+                    <option value="Complaints">Complaints</option>
+                    <option value="General Info">General Info</option>
+                </select>
+                <textarea id="message" placeholder="Shipment Details..." rows="4"></textarea>
+                <button type="submit" class="btn-primary full">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+/* --- TABLETS & SMALL LAPTOPS (Max 1024px) --- */
+@media (max-width: 1024px) {
+    h1 {
+        font-size: 2.8rem; /* Shrink hero title slightly */
+    }
+    
+    .contact-wrapper {
+        gap: 40px; /* Reduce space between info and form */
+    }
+}
+
+/* --- MOBILE DEVICES (Max 768px) --- */
+@media (max-width: 768px) {
+    /* Navigation */
+    .nav-links {
+        display: none; /* Hide desktop links; ideally replaced with a burger menu */
+    }
+    
+    .nav-wrapper {
+        justify-content: center; /* Center the logo on mobile */
+    }
+
+    /* Hero Section */
+    .hero {
+        height: auto;
+        padding: 80px 0;
+        text-align: center;
+    }
+    
+    .hero p {
+        margin: 0 auto 30px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    /* Services & Workflow */
+    .service-grid {
+        grid-template-columns: 1fr; /* Stack service cards vertically */
+    }
+
+    .workflow-steps {
+        flex-direction: column; /* Stack workflow steps 1-4 */
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    /* Leadership Grid */
+    .leader-grid {
+        grid-template-columns: 1fr; /* One leader per row */
+    }
+
+    /* Contact & Form */
+    .contact-wrapper {
+        grid-template-columns: 1fr; /* Stack contact info above the form */
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+
+    .region-box {
+        border-left: none;
+        border-top: 3px solid var(--blue); /* Move border to top for mobile vertical flow */
+        padding-left: 0;
+        padding-top: 20px;
+    }
+}
+
+/* --- SMALL MOBILE (Max 480px) --- */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    .badge {
+        font-size: 0.7rem;
+    }
+
+    .pro-form {
+        padding: 20px; /* Tighter padding for small screens */
+    }
+}
