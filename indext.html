@@ -19,12 +19,18 @@
                     <span class="brand-tagline">Logistics</span>
                 </div>
             </div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#leadership">Leadership</a></li>
-                <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
-            </ul>
+           <div class="menu-container">
+                <div class="menu-toggle" id="mobile-menu">
+                    <span>MENU</span>
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#leadership">Leadership</a></li>
+                    <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+                </ul>
+            </div>
         </div>
     </nav>
 
@@ -34,13 +40,13 @@
                 <span class="badge">EST. 2013 | SADC REGION</span>
                 <h1>Seamless Cross-Border <br><span class="text-blue">Logistics Solutions.</span></h1>
                 <p>Specialized transport for minerals, machinery, and essential goods between South Africa and the DRC.</p>
-                <a href="#contact" class="btn-primary">Shipment</a>
+                <a href="#contact" class="btn-primary">Start Shipment</a>
             </div>
         </div>
     </header>
 
     <section id="services" class="section container">
-        <h2 class="section-title">Our Service Offering</h2>
+        <h2 class="section-title text-center">Our Service Offering</h2>
         <div class="service-grid">
             <div class="service-card">
                 <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1558981396-5fcf84bdf14d?auto=format&fit=crop&w=800&q=80')"></div>
@@ -50,46 +56,67 @@
                 <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80')"></div>
                 <div class="card-label">Household Products</div>
             </div>
-         <div class="service-card">
-    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1501522306109-b3a16e72824e?q=80&w=1470&auto=format&fit=crop')"></div>
-    <div class="card-label">Vehicle & Machinery</div>
-</div>
+            <div class="service-card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1501522306109-b3a16e72824e?q=80&w=1470&auto=format&fit=crop')"></div>
+                <div class="card-label">Vehicle & Machinery</div>
+            </div>
             <div class="service-card">
                 <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80')"></div>
                 <div class="card-label">Construction Equipment</div>
             </div>
         </div>
+    </section>
 
-        <div class="workflow-container">
-            <h3 class="text-center mb-sm">Operational WorkFlow</h3>
-            <div class="chevron-path">
-                <div class="chevron-step">
-                    <div class="chevron-content">
-                        <span class="step-num">01</span>
-                        <i class="fas fa-comments-dollar"></i>
-                        <p>Consultation</p>
+    <section id="workflow" class="section bg-light">
+      
+        <div class="container">
+          <div class="map-container container mb-sm">
+    <div class="map-header">
+        <span class="live-dot"></span>
+        <strong>Main SADC Corridor: Johannesburg <i class="fas fa-arrow-right"></i> Lubumbashi</strong>
+    </div>
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d15764044.897455853!2d18.6792348125!3d-20.457805149999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x1e950c68f0c69489%3A0x18ed575391d0cf39!2sJohannesburg%2C%20South%20Africa!3m2!1d-26.2041028!2d28.0473051!4m5!1s0x19723f5387413349%3A0x959714399e2a6c6a!2sLubumbashi%2C%20Democratic%20Republic%20of%20the%20Congo!3m2!1d-11.6876026!2d27.5026174!5e0!3m2!1sen!2sza!4v1715800000000!5m2!1sen!2sza" 
+        width="100%" height="400" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy">
+    </iframe>
+</div>
+            <h2 class="section-title text-center">Operational Workflow</h2>
+            
+            <div class="workflow-horizontal">
+                <div class="workflow-step">
+                    <div class="workflow-icon-wrap">
+                        <i class="fas fa-handshake"></i>
+                        <span class="step-badge">01</span>
                     </div>
+                    <h4>Consultation</h4>
+                    <p>Initial requirements and route analysis.</p>
                 </div>
-                <div class="chevron-step">
-                    <div class="chevron-content">
-                        <span class="step-num">02</span>
+                <div class="workflow-connector"></div>
+                <div class="workflow-step">
+                    <div class="workflow-icon-wrap">
                         <i class="fas fa-file-invoice-dollar"></i>
-                        <p>Negotiation</p>
+                        <span class="step-badge">02</span>
                     </div>
+                    <h4>Quotation</h4>
+                    <p>Formal negotiation and cost approval.</p>
                 </div>
-                <div class="chevron-step">
-                    <div class="chevron-content">
-                        <span class="step-num">03</span>
-                        <i class="fas fa-container-storage"></i>
-                        <p>Acquisition</p>
+                <div class="workflow-connector"></div>
+                <div class="workflow-step">
+                    <div class="workflow-icon-wrap">
+                        <i class="fas fa-warehouse"></i>
+                        <span class="step-badge">03</span>
                     </div>
+                    <h4>Acquisition</h4>
+                    <p>Goods collection and warehousing.</p>
                 </div>
-                <div class="chevron-step">
-                    <div class="chevron-content">
-                        <span class="step-num">04</span>
+                <div class="workflow-connector"></div>
+                <div class="workflow-step">
+                    <div class="workflow-icon-wrap">
                         <i class="fas fa-truck-fast"></i>
-                        <p>Confirmation</p>
+                        <span class="step-badge">04</span>
                     </div>
+                    <h4>Transport</h4>
+                    <p>Delivery and final confirmation.</p>
                 </div>
             </div>
         </div>
@@ -98,13 +125,33 @@
     <section class="section bg-light">
         <div class="container text-center">
             <h3 class="mb-xs">Corporate Strategic Partners</h3>
-            <p class="small-text mb-sm">Select a partner to view their Corporate Wikipedia profile</p>
             <div class="partner-grid">
-                <div class="partner-item" onclick="openPartner('EL Metals')"><i class="fas fa-industry"></i><span>EL Metals</span></div>
-                <div class="partner-item" onclick="openPartner('CDM Mining')"><i class="fas fa-mountain-city"></i><span>CDM Mining</span></div>
-                <div class="partner-item" onclick="openPartner('Sicomine')"><i class="fas fa-bridge"></i><span>Sicomine</span></div>
-                <div class="partner-item" onclick="openPartner('Astone')"><i class="fas fa-helmet-safety"></i><span>Astone</span></div>
+                <div class="partner-item" onclick="openPartner('EL Metals')">
+                    <img src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?w=400&h=300&fit=crop" alt="EL Metals">
+                    <span>EL Metals</span>
+                </div>
+                <div class="partner-item" onclick="openPartner('CDM Mining')">
+                    <img src="https://images.unsplash.com/photo-1578319439584-104c94d37305?w=400&h=300&fit=crop" alt="CDM Mining">
+                    <span>CDM Mining</span>
+                </div>
+                <div class="partner-item" onclick="openPartner('Sicomine')">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19480c5?w=400&h=300&fit=crop" alt="Sicomine">
+                    <span>Sicomine</span>
+                </div>
+                <div class="partner-item" onclick="openPartner('Astone')">
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=400&h=300&fit=crop" alt="Astone">
+                    <span>Astone</span>
+                </div>
+                <div class="partner-item" onclick="openPartner('CMB')">
+                    <img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?w=400&h=300&fit=crop" alt="CMB">
+                    <span>CMB</span>
+                </div>
+                <div class="partner-item" onclick="openPartner('E-Met Logistic')">
+                    <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=400&h=300&fit=crop" alt="E-Met Logistic">
+                    <span>E-Met Logistic</span>
+                </div>
             </div>
+            <p class="small-text" style="margin-top:25px; opacity:0.8;"><i class="fas fa-award"></i> Recognized Participant: Logistic Indaba</p>
         </div>
     </section>
 
@@ -118,7 +165,7 @@
             <div class="wiki-body">
                 <table class="wiki-table">
                     <tr><th>Industry</th><td id="wikiIndustry"></td></tr>
-                    <tr><th>Key Operations</th><td id="wikiOps"></td></tr>
+                    <tr><th>Operations</th><td id="wikiOps"></td></tr>
                     <tr><th>Region</th><td id="wikiRegion"></td></tr>
                     <tr><th>Headquarters</th><td id="wikiHQ"></td></tr>
                 </table>
@@ -190,17 +237,48 @@
             <form id="contactForm" class="pro-form">
                 <input type="text" id="name" placeholder="Full Name" required>
                 <input type="email" id="email" placeholder="Corporate Email" required>
-                <select id="intent" required>
-                    <option value="" disabled selected>Select Intent</option>
-                    <option value="Booking">Cargo Booking</option>
-                    <option value="Complaints">Complaints</option>
-                    <option value="General Info">General Info</option>
+              <select id="intent" required>
+    <option value="" disabled selected>Select Intent</option>
+    <option value="Booking">Cargo Booking</option>
+    <option value="General Info">General Info</option>
+    <option value="Complaint">Support / Complaint</option> </select>
                 </select>
                 <textarea id="message" placeholder="Shipment Details..." rows="4"></textarea>
                 <button type="submit" class="btn-primary full">Submit Request</button>
             </form>
         </div>
     </section>
+<div id="ai-chat-container">
+    <button id="chat-toggle" class="chat-fab">
+        <i class="fas fa-comment-dots"></i>
+        <span class="online-indicator"></span>
+    </button>
+
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="header-info">
+                <i class="fas fa-robot bot-icon"></i>
+                <div>
+                    <strong>Uriyah Support</strong>
+                    <p>Online | SADC Region</p>
+                </div>
+            </div>
+            <button id="close-chat" class="close-chat">&times;</button>
+        </div>
+        <div id="chat-messages" class="chat-messages">
+            <div class="message ai-msg">Welcome to Uriyah Logistics. I can help you with tracking, quotes, or routes to the DRC. What can I do for you today?</div>
+        </div>
+        <form id="chat-form" class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Type your question here..." autocomplete="off">
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+    </div>
+</div>
+    <footer style="background: #051020; color: rgba(255,255,255,0.6); padding: 30px 0; text-align: center; font-size: 0.85rem;">
+        <div class="container">
+            <p>&copy; 2026 Uriyah Logistics (PTY) LTD. | Premium SADC Supply Chain Solutions</p>
+        </div>
+    </footer>
 
     <script src="main.js"></script>
 </body>
